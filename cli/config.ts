@@ -1,9 +1,10 @@
-// Supabase config — estas credenciais são públicas por design (anon key).
+// Supabase config — estas credenciais são públicas por design (chave publicável, sb_publishable_…;
+// a anon JWT legada foi desligada em 10/12/2026).
 // A anon key sozinha não dá acesso a nada — toda query passa pelas policies RLS.
 // O JWT pessoal de cada usuário é o que autoriza o acesso aos dados dele.
 export const SUPABASE_URL = 'https://xmqmuxwlecjbpubjdkoj.supabase.co';
 export const SUPABASE_ANON_KEY =
-  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhtcW11eHdsZWNqYnB1Ympka29qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzIzNzQzNzAsImV4cCI6MjA4Nzk1MDM3MH0.fzHfYzJNeCUnG6DjoHYPPbUg3Q1paMPGaDruiDGe1MU';
+  'sb_publishable_iVmq5IWg-lmjGyx4cJ9Whg_ojSW8Mmw';
 
 // OAuth callback (loopback local — só a própria máquina acessa)
 export const CALLBACK_PORT = 54321;

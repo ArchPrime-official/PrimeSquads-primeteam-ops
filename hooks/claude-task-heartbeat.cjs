@@ -42,7 +42,7 @@ process.on('uncaughtException', () => process.exit(0));
 process.on('unhandledRejection', () => process.exit(0));
 
 const SUPABASE_URL = 'https://xmqmuxwlecjbpubjdkoj.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhtcW11eHdsZWNqYnB1Ympka29qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzIzNzQzNzAsImV4cCI6MjA4Nzk1MDM3MH0.fzHfYzJNeCUnG6DjoHYPPbUg3Q1paMPGaDruiDGe1MU';
+const SUPABASE_ANON_KEY = 'sb_publishable_iVmq5IWg-lmjGyx4cJ9Whg_ojSW8Mmw';
 const SESSION_PATH = path.join(os.homedir(), '.primeteam', 'session.json');
 const SESSION_ID_PATH = path.join(os.homedir(), '.primeteam', `claude-session-${process.ppid}.txt`);
 const REQUEST_TIMEOUT_MS = 1500;

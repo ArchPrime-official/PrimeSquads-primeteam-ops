@@ -16,7 +16,7 @@
 set -euo pipefail
 
 readonly SUPABASE_URL="https://xmqmuxwlecjbpubjdkoj.supabase.co"
-readonly SUPABASE_ANON="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhtcW11eHdsZWNqYnB1Ympka29qIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzIzNzQzNzAsImV4cCI6MjA4Nzk1MDM3MH0.fzHfYzJNeCUnG6DjoHYPPbUg3Q1paMPGaDruiDGe1MU"
+readonly SUPABASE_ANON="sb_publishable_iVmq5IWg-lmjGyx4cJ9Whg_ojSW8Mmw"
 readonly REPO_RAW="https://raw.githubusercontent.com/ArchPrime-official/PrimeSquads-primeteam-ops/main"
 
 CLAUDE_DIR="$HOME/.claude"
